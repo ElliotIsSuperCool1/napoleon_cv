@@ -178,4 +178,8 @@ body {
         width: 100%;
         min-width: 0;
     }
+    .skill:last-child .skill-bar{
+        margin-bottom: 30px;
+    }
+
 }
