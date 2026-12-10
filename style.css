@@ -1,0 +1,164 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&display=swap');
+
+main {
+
+
+    background-color: var(--color-secondary);
+    border-radius: 10px;
+    font-family: 'Times New Roman', Times, serif;
+
+}
+
+:root{
+    --color-primary: #1D3557;
+    --color-secondary: antiquewhite;
+    --color-accent: #B08D57;
+    --color-text: black;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --color-primary: #0B1422;
+        --color-secondary: #1C2736;
+        --color-accent: #C5A15B;
+        --color-text: #F5F0E6;
+    }
+}
+
+
+
+.personal_info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: var(--color-accent);
+}
+
+.kejsare{
+    display: flex;
+    color: var(--color-accent);
+    font-size: 20px;
+    align-self: center;
+    flex-direction: column;
+
+}
+
+.about_me {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    font-size: 20px;
+    flex-direction: column;
+    
+}
+
+header img {
+    display: flex;
+    -ms-flex-align: start;
+    padding: 15px;
+    height: 150px;
+    width: 150px;
+    border-radius: 50%;
+    border: 3px solid var(--color-accent);
+    background-image: url(french.jpeg);
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    padding: 20px;
+    border-radius: 10px;
+
+}
+
+h2 {
+    padding-bottom: 5px;
+    padding-top: 20px;
+    border-bottom: 2px solid var(--color-accent);
+    font-family: 'Cinzel', serif;
+}
+
+h1 {
+    margin-bottom: 1px;
+    color: var(--color-accent);
+}
+
+h2 {
+    padding-bottom: 5px;
+    border-bottom: 2px solid;
+    padding-left: 20px;
+    padding-right: 20px;
+    color: var(--color-text);
+}
+
+.text {
+    text-align: center;
+    font-size: 18px;
+    color: var(--color-text);
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    gap: 2rem;
+}
+
+.wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    min-height: 100vh;
+    gap: 0;
+}
+
+.sidebar {
+    flex-grow: 1;
+    flex-basis: 250px;
+    flex: 0 0 40%;
+    min-height: 100vh;
+    background-color: var(--color-primary);
+    
+
+}
+
+.main {
+    flex: 1;
+    padding: 30px;
+    box-sizing: border-box;
+    flex-grow: 999;
+    flex-basis: 0;
+    min-width: 50%;
+}
+
+
+.skill-bar {
+    display: flex;
+    align-items: center;
+    background-color: #e0e0e0;
+    border-radius: 10px;
+    height: 12px;
+    overflow: hidden;
+    width: 80%;
+    margin: 0 auto;
+    
+}
+
+.skill p{
+    color: var(--color-accent);
+    justify-content: center;
+    font-size: 20px;
+    margin: 1 auto;
+    padding-left: 60px;
+}
+
+.skill-progress {
+    background-color: var(--color-accent);
+    height: 100%;
+    display: flex;
+    color: var(--color-accent);
+}
