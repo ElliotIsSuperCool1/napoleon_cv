@@ -161,3 +161,21 @@ body {
     display: flex;
     color: var(--color-accent);
 }
+
+
+@media screen and (max-width: 600px) {
+    .wrapper {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        flex: none;
+        width: 100%;
+        min-height: auto;
+    }
+
+    .main {
+        width: 100%;
+        min-width: 0;
+    }
+}
